@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "firebase": "^12.10.0",
+    "firebase": "^13.5.1",
     "typed.js": "^2.1.0"
   }
 }
